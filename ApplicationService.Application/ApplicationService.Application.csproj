@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ApplicationService.Domain\ApplicationService.Domain.csproj" />
+    <ProjectReference Include="..\ApplicationService.Infrastructure\ApplicationService.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="Shared.Events\Shared.Events.csproj" />
+    <None Include="shared.messaging\Shared.Messaging.csproj" />
+  </ItemGroup>
+
+</Project>
